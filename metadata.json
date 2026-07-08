@@ -1,0 +1,6 @@
+{
+  "name": "Complaint Management System",
+  "description": "An enterprise-grade platform for registering, tracking, resolving, and analyzing complaints with AI-powered category and priority suggestion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
